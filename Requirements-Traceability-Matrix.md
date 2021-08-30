@@ -41,7 +41,7 @@ inventory, and 6) purchase beverage.
 | :---: | --- | --- | --- |
 | RQ01 | Add a Recipe | TC01, TC02, TC03, TC04 | TC01-passed <br> TC02-failed <br> TC03-passed <br> TC04-passed |
 | RQ02 | Delete a Recipe | TC05, TC06 | TC05-passed <br> TC06-passed |
-| RQ03 | Edit a Recipe | TC07, TC08 | TC07-passed <br> TC08-passed |
+| RQ03 | Edit a Recipe | TC07, TC08 | TC07-failed <br> TC08-passed |
 | RQ04 | Add Inventory | TC09, TC10 | TC09-passed <br> TC10-passed |
 | RQ05 | Check Inventory | TC11 | TC11-failed |
 | RQ06 | Purchase Beverage | TC12, TC13, TC14, TC015 | TC12-passed <br> TC13-passed <br> TC14-passed <br> TC15-passed |
