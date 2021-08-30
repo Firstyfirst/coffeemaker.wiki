@@ -2,10 +2,21 @@
 
 | ID | Name |
 | --- | --- |
-| TC01 |  |
-| TC01 |  |
-| TC01 |  |
-| TC01 |  |
-| TC01 |  |
-| TC01 |  |
-| TC01 |  |
+| TC01 | testMakeCoffeeMoreAmtPaid |
+| TC02 | testMakeCoffeeLessAmtPaid |
+| TC03 | testMakeCoffeeEnoughAmtPaid |
+| TC04 | testMakeCoffeeOrderNotInRecipes |
+| TC05 | testAddCorrectNumberOfRecipes |
+| TC06 | testAddWrongNumberOfRecipes |
+| TC07 | testAddTheUniqueNameOfRecipe |
+| TC08 | testAddTheNotUniqueNameOfRecipe |
+| TC09 | testDeleteExistedRecipe |
+| TC10 | testDeleteNotExistedRecipe |
+| TC11 | testEditExistedRecipe |
+| TC12 | testEditNotExistedRecipe |
+| TC13 | testAddInventory |
+| TC14 | testAddInventoryException |
+| TC15 | testCheckInventory |
+| TC16 | testPurchaseBeverageEnoughMoney |
+| TC17 | testPurchaseBeverageNotHaveBeverage |
+| TC18 | testPurchaseBeverageNotEnoughMoney |
