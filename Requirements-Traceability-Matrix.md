@@ -38,11 +38,11 @@ user input: 1) add recipe, 2) delete a recipe, 3) edit a recipe, 4) add inventor
 inventory, and 6) purchase beverage.
 
 | Requirement ID | Requirement | Test case ID | Status |
-| --- | --- | --- | --- |
-| RQ01 | Add a Recipe | TC01, TC02, TC03, TC04 |  |
-| RQ02 | Delete a Recipe | TC05, TC06 |  |
-| RQ03 | Edit a Recipe | TC07, TC08 |  |
-| RQ04 | Add Inventory | TC09, TC11 |  |
-| RQ05 | Check Inventory | TC12 |  |
-| RQ06 | Purchase Beverage | TC13, TC14, TC15, TC016 |  |
-| RQ07 | Waiting State |  |  |
+| :---: | --- | --- | --- |
+| RQ01 | Add a Recipe | TC01, TC02, TC03, TC04 | TC01-passed <br> TC02-passed <br> TC03-passed <br> TC04-passed |
+| RQ02 | Delete a Recipe | TC05, TC06 | TC05-passed <br> TC06-passed |
+| RQ03 | Edit a Recipe | TC07, TC08 | TC07-passed <br> TC08-passed |
+| RQ04 | Add Inventory | TC09, TC10 | TC09-passed <br> TC10-passed |
+| RQ05 | Check Inventory | TC11 | TC11-failed |
+| RQ06 | Purchase Beverage | TC12, TC13, TC14, TC015 | TC12-passed <br> TC13-passed <br> TC14-passed <br> TC15-passed |
+| RQ07 | Waiting State | N/A | N/A |
