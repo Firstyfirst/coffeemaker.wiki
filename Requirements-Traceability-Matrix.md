@@ -39,7 +39,7 @@ inventory, and 6) purchase beverage.
 
 | Requirement ID | Requirement | Test case ID | Status |
 | :---: | --- | --- | --- |
-| RQ01 | Add a Recipe | TC01, TC02, TC03, TC04 | TC01-passed <br> TC02-passed <br> TC03-passed <br> TC04-passed |
+| RQ01 | Add a Recipe | TC01, TC02, TC03, TC04 | TC01-passed <br> TC02-failed <br> TC03-passed <br> TC04-passed |
 | RQ02 | Delete a Recipe | TC05, TC06 | TC05-passed <br> TC06-passed |
 | RQ03 | Edit a Recipe | TC07, TC08 | TC07-passed <br> TC08-passed |
 | RQ04 | Add Inventory | TC09, TC10 | TC09-passed <br> TC10-passed |
