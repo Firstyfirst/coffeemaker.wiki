@@ -39,10 +39,10 @@ inventory, and 6) purchase beverage.
 
 | Requirement ID | Requirement | Test case ID | Status |
 | --- | --- | --- | --- |
-| RQ01 | Add a Recipe | TC05, TC06, TC07, TC08 |  |
-| RQ02 | Delete a Recipe | TC09, TC10 |  |
-| RQ03 | Edit a Recipe | TC11, TC 12 |  |
-| RQ04 | Add Inventory | TC13, TC14 |  |
-| RQ05 | Check Inventory |  |  |
-| RQ06 | Purchase Beverage | TC01, TC02, TC03, TC04 |  |
+| RQ01 | Add a Recipe | TC01, TC02, TC03, TC04 |  |
+| RQ02 | Delete a Recipe | TC05, TC06 |  |
+| RQ03 | Edit a Recipe | TC07, TC08 |  |
+| RQ04 | Add Inventory | TC09, TC11 |  |
+| RQ05 | Check Inventory | TC12 |  |
+| RQ06 | Purchase Beverage | TC13, TC14, TC15, TC016 |  |
 | RQ07 | Waiting State |  |  |
